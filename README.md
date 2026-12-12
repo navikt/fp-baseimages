@@ -1,8 +1,7 @@
 # Foreldrepenger Baseimage
 Base docker image brukt i alle Foreldrepenger apper.
 
-Tilgjengelige images:
-* Chainguard OpenJdk JRE 25, 27 ([`chainguard/jre/`](chainguard/jre))
+Vi bygger to [Chainguard OpenJDK JRE-images](chainguard/jre): `jre-25` (gjeldende LTS) og `jre-latest` (nyeste versjon).
 
 ## Bygg lokalt
 ```shell script
